@@ -1,0 +1,2 @@
+export const TIMER_INITIAL_SECONDS = 120;
+export const TIMER_DANGER_SECONDS = 30;
